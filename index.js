@@ -1,5 +1,5 @@
 import express from "express"
-import { exercicio1Post, exercicio2post, exercicio3post, exercicio4post, exercicio5post} from "./controller/exercicios.js"
+import { exercicio1Post, exercicio2post, exercicio3post, exercicio4post, exercicio5post, exercicio6post} from "./controller/exercicios.js"
 const app = express()
 app.use(express.json())
 const port = 3000
@@ -54,6 +54,8 @@ app.post('/exercicio4', exercicio4post)
 // // Peça uma distância em milhas e converta para quilômetros.
 // //     (Dica: 1 milha = 1.60934 km)
 app.post('/exercicio5', exercicio5post)
+
+app.post('/exercicio6', exercicio6post)
 
 app.listen(port, () => {
   console.log(`Servidor rodando na porta ${port}`)

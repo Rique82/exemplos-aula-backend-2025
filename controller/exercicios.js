@@ -8,7 +8,7 @@
 
 // }
 
-import { conversãoF, km, media, salario, soma } from "../services/exercicios.js"
+import { conversãoF, hr, km, media, min, salario, soma } from "../services/exercicios.js"
 
 export const exercicio1Post = (req, res) => {
 
@@ -56,4 +56,13 @@ export const exercicio5post = (req, res) => {
     const conversão = km(milha)
     res.status(200).send({milha, conversão})
 
+}
+
+export const exercicio6post = (req, res) => {
+
+    const eventoSegundos = req.body.E
+    const horas = hr(eventoSegundos)
+    const minutos = min(eventoSegundos)
+
+    res.status(200).send({eventoSegundos, horas, minutos})
 }

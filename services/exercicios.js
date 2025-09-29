@@ -17,3 +17,11 @@ export function conversãoF(C) {
 export function km (milha){
    return milha * 1.60934
 }
+
+export function hr(eventoSegundos){
+    return (eventoSegundos/3600)
+}
+
+export function min(eventoSegundos){
+    return(eventoSegundos/60)
+}
