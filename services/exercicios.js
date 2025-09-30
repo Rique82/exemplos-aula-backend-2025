@@ -1,5 +1,8 @@
 export function soma(num1,num2) {
-    return num1 + num2
+    const num1Inteiro = num1 * 100
+    const num2Inteiro = num2 * 100
+    const result = num1Inteiro + num2Inteiro
+    return result/100
 }
 
 export function salario(ValorHora,QtdHoras) {
@@ -7,7 +10,14 @@ export function salario(ValorHora,QtdHoras) {
 }
 
 export function media(p1,p2,p3,p4,p5) {
-    return (p1+p2+p3+p4+p5)/5
+    const p1Inteiro = p1*100
+    const p2Inteiro = p2*100
+    const p3Inteiro = p3*100
+    const p4Inteiro = p4*100
+    const p5Inteiro = p5*100
+    const result = (p1Inteiro+p2Inteiro+p3Inteiro+p4Inteiro+p5Inteiro)/5
+
+    return result/100
 }
 
 export function conversãoF(C) {
