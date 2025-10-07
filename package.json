@@ -1,21 +1,20 @@
 {
   "name": "exemplos-aula-backend-2025",
   "version": "1.0.0",
-  "description": "projeto de exemplo JP",
+  "description": "Exemplo de aula - review",
   "main": "index.js",
   "type": "module",
   "scripts": {
     "dev": "node --watch ./src/index.js",
-    "test": "cross-env TEST=true node --experimental-vm-modules node_modules/jest/bin/jest.js --coverage"
+    "test": "cross-env TEST=true node --experimental-vm-modules node_modules/jest/bin/jest.js"
   },
   "author": "Henrique",
   "license": "ISC",
   "dependencies": {
-    "express": "^5.1.0",
-    "nodemon": "^3.1.10"
+    "express": "5.1.0"
   },
   "devDependencies": {
-    "cross-env": "^10.1.0",
-    "jest": "^30.2.0"
+    "cross-env": "10.1.0",
+    "jest": "30.2.0"
   }
 }
